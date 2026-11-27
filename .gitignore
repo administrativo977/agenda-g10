@@ -2,3 +2,4 @@
 /.openai/
 .env*
 *.tar.gz
+/public/
