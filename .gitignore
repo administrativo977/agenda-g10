@@ -1,0 +1,4 @@
+/dist/server/
+/.openai/
+.env*
+*.tar.gz

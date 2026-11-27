@@ -1,0 +1,5 @@
+CREATE TABLE agenda_items (
+  id TEXT PRIMARY KEY NOT NULL,
+  data TEXT NOT NULL,
+  deleted INTEGER NOT NULL DEFAULT 0
+);
